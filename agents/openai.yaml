@@ -1,0 +1,7 @@
+interface:
+  display_name: "ByteDance AI Role Taxonomy"
+  short_description: "Map AI internship roles to skills and fit"
+  default_prompt: "Use $bytedance-ai-role-taxonomy to build a public-source AI internship role taxonomy and, if I provide a resume, match the categories to my profile."
+
+policy:
+  allow_implicit_invocation: true
